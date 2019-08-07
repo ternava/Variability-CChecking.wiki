@@ -21,4 +21,4 @@ The available code from the case studies:
 
 ## Feature Models
 
-*[Feature Models](https://github.com/ternava/Variability-CChecking/wiki/Feature-Models)
+* [Feature Models](https://github.com/ternava/Variability-CChecking/wiki/Feature-Models)
