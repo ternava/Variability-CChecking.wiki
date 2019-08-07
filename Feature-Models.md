@@ -1,6 +1,6 @@
 ## The Feature Models of four case studies
 <br>
-#####1. <i>Expressions problem Software Product Line</i> (EPL)
+##1. <i>Expressions problem Software Product Line</i> (EPL)
 
 ![EPL](https://github.com/ternava/Expressions_SPL/blob/master/images/ExpressionsSPL.png)
 
