@@ -20,11 +20,4 @@ The available code from the case studies:
 * [Expressions SPL](https://github.com/ternava/Variability-CChecking/tree/master/src/SPL_Analysed_Examples/ExpressionsProblemSPL)
 
 
-## Excerpts
-Some excerpts from the variability implementation in the Graph SPL
-* [**Unweighted** default variant](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-1-the-unweighted-default-variant)
-* [**Include** constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-include-constraint)
-* [**Exclude** constraint](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Graph-SPL#excerpt-2-implementation-of-exclude-constraint)
-
-Some excerpts from the variability implementation in the Microwave Oven SPL
-* [**Display Language** variation point](https://github.com/ternava/Expressions_SPL/wiki/Excerpts:-Microwave-Oven-SPL#excerpt-1-display-language-variation-point)
+## Feature Models
